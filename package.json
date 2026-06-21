@@ -1,0 +1,17 @@
+{
+  "name": "react-task-manager",
+  "version": "1.0.0",
+  "description": "A beginner-friendly React task manager built with Vite, JavaScript, and plain CSS.",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@vitejs/plugin-react": "latest",
+    "vite": "latest",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {}
+}
